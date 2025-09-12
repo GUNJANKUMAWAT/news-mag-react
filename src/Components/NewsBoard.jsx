@@ -3,7 +3,6 @@ import NewsItem from "./NewsItem";
 import { useParams } from 'react-router-dom';
 
 const NewsBoard = () => {
-  console.log("Vercel is seeing this API Key:", import.meta.env.VITE_API_KEY);
   const [articles, setArticles] = useState([]);
   const [loading, setLoading] = useState(true);
   const { category } = useParams();
@@ -25,10 +24,6 @@ const NewsBoard = () => {
 
   return (
     <div>
-      <p style={{ textAlign: "center", color: "red", fontSize: "20px" }}>
-        Debug Key: {import.meta.env.VITE_API_KEY}
-      </p>
-
       <h2 className="text-center my-4">Latest <span className="badge bg-danger">News</span></h2>
 
       {loading ? (
